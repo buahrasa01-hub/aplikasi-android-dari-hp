@@ -4,9 +4,7 @@ Proyek contoh untuk tutorial YouTube channel **Bu Ah** (@buah2891): bikin aplika
 Android dari HP, tanpa laptop, tanpa ketik kode, gratis — pakai
 [MIT App Inventor](https://ai2.appinventor.mit.edu/).
 
-🎥 **Video tutorial:** https://youtu.be/
-
-> Tautan video di atas masih placeholder — URL final video tutorial akan diisi di sini.
+🎥 **Video tutorial:** https://youtu.be/zV7BzAepSnI
 
 ## Isi repo ini
 
